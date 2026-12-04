@@ -1,0 +1,12 @@
+LICENÇA - MultiplayCH
+
+Versão 1.0 - Copyright (c) 2026 José Cláudio. Todos os direitos sobre a autoria original pertencem a José Cláudio.
+
+Você pode usar, copiar, editar, melhorar e compartilhar este programa de graça, desde que mantenha o nome do autor original.
+
+É PROIBIDO:
+1. Dizer que este programa é de outra pessoa, ou que é criação sua, ou tirar o nome do autor original.
+2. Vender este programa, ou cobrar por ele, pelo instalador, pela cópia ou pelo acesso.
+3. Enviar, divulgar ou distribuir este programa por links, sites, grupos ou programas maliciosos, falsos ou que espalhem vírus.
+
+O programa é fornecido "como está", sem garantia de qualquer tipo.
