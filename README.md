@@ -14,7 +14,7 @@ Versão 1.0
 
 Baixe sempre pela página oficial de releases do projeto:
 
-https://github.com/CriaPlayYT/MultiplayCH/releases
+**Full Changelog**: https://github.com/CriaPlayYT/MultiplayCH/commits/v1.0
 
 Baixe o arquivo `MultiplayCH_Instalador.exe` da versão mais recente.
 
